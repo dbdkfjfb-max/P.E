@@ -1,0 +1,6 @@
+{
+  "name": "체육 스포츠 전략 시뮬레이터",
+  "description": "학생들이 체육 수업에서 배운 스포츠 전략 지식을 직접 구성하고 시뮬레이션하며 배우는 웹 애플리케이션",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
